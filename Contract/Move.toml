@@ -1,0 +1,15 @@
+[package]
+name = "CedraWallet"
+version = "1.0.0"
+authors = []
+
+[addresses]
+CedraWallet = "0x44902c8be2994f89b955ef1a331c39cd2dd9f421c29d427aae92d23bae07dc38"
+
+[dev-addresses]
+CedraWallet = "0xcafe"
+
+[dependencies]
+CedraFramework = { git = "https://github.com/cedra-labs/cedra-framework.git", subdir = "cedra-framework", rev = "main" }
+
+[dev-dependencies]
